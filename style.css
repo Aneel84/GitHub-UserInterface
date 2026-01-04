@@ -1,0 +1,63 @@
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: #f8fafc;
+}
+
+.text-indigo { color: #6366f1; }
+
+.section-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  font-weight: 800;
+}
+
+.section-header p {
+  color: #64748b;
+}
+
+.github-card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.github-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.github-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.github-card h5 {
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.github-card p {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.github-card a {
+  text-decoration: none;
+  color: white;
+  background: #6366f1;
+  padding: 8px 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.github-card a:hover {
+  background: #4f46e5;
+}
